@@ -4,6 +4,7 @@
   <a href="https://github.com/smukh/founder-decisions/tree/main/skills"><img alt="Skills: 17" src="https://img.shields.io/badge/skills-17-1f6feb"></a>
   <a href="https://agentskills.io/specification"><img alt="Format: Agent Skills" src="https://img.shields.io/badge/format-Agent%20Skills-6f42c1"></a>
   <a href="https://github.com/smukh/founder-decisions/tags"><img alt="Latest version" src="https://img.shields.io/github/v/tag/smukh/founder-decisions?label=version"></a>
+  <a href="https://github.com/smukh/founder-decisions/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/smukh/founder-decisions?label=license"></a>
   <a href="https://github.com/smukh/founder-decisions/archive/refs/heads/main.zip"><img alt="Download the offline prompt builder and skills" src="https://img.shields.io/badge/offline-prompt%20builder-16764b"></a>
   <a href="https://github.com/smukh/founder-decisions"><img alt="GitHub stars" src="https://img.shields.io/github/stars/smukh/founder-decisions?style=flat&amp;logo=github"></a>
 </p>
@@ -132,3 +133,7 @@ Check the available names with `hermes skills list`.
 The [reading guide](docs/READINGS.md) connects each of the [24 original selections](https://24-founder-essays.vercel.app/) to the skills that use it. The authors are Marc Andreessen, Paul Graham, Andrew Chen, Ben Horowitz, Kevin Kelly, Sam Altman, Ben Thompson, Eugene Wei, Naval Ravikant, Brian Balfour, Joel Spolsky, Bill Gurley, Chris Dixon and Rahul Vohra.
 
 The packaging follows [Neeeophytee’s Finding-Unknowns Skills](https://github.com/Neeeophytee/finding-unknowns-skills). The workflows and synthetic examples are independent adaptations. See [attribution](NOTICE.md) and the [bibliography](references.bib).
+
+## License
+
+Founder Decisions is available under the [MIT License](LICENSE). The original essays remain under their authors’ respective terms. See [attribution](NOTICE.md).
