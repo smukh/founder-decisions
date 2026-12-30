@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-__STYLE_HASH__'; script-src 'sha256-__SCRIPT_HASH__'; object-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Founder Decisions — 24 Essays. 14 Thinkers. 17 Decision Skills. · Offline prompt builder</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f3eb;color:#18382f;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1150px;margin:auto;padding:30px 36px}header,footer,.line{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #b7c2b4;padding-bottom:17px}.logo{font:600 21px Georgia,serif;letter-spacing:-.5px}.dot{color:#ba5029}small,.label{font:600 11px/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.25px}.label{color:#984329}h1{font:normal clamp(32px,4.5vw,53px)/1.08 Georgia,serif;letter-spacing:-1.5px;margin:14px 0}p{margin:8px 0 17px;color:#4a6055}section{padding:25px 0 8px}article{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}aside,.panel{min-width:0;background:#fffef9;border:1px solid #d3d7cc;border-radius:15px;padding:22px}aside{background:#123e34;color:#fcfaf0;border-color:#123e34}#focusBox{margin-top:15px}aside p{color:#c9dbd1}h2{font-size:17px;margin:0}label{display:block;font-size:14px;font-weight:600}button,textarea,select,input{font:inherit;border-radius:7px;border:1px solid #b9c5b8;padding:10px;color:inherit;background:white;max-width:100%}textarea,select,input{width:100%}select{margin:6px 0 22px;font-weight:500;font-size:15px}textarea{display:block;resize:vertical;font-size:15px;line-height:1.5;margin:8px 0 10px}button{background:#f1f4ea;color:#18382f;font-weight:600;font-size:13px;cursor:pointer;padding:8px 12px}button:hover{background:#dee9cf}aside button{background:#daf399;border:none}button:disabled{opacity:.55;cursor:default}#mode{display:flex;gap:4px;background:#0c3028;padding:4px;border-radius:9px;margin-top:17px}#mode button{flex:1;background:transparent;color:#fff}#mode button[aria-pressed=true]{background:#daf399;color:#163f34}#out{border-color:#41675e;color:#f9faef;background:#10372f;font:13px/1.58 ui-monospace,monospace;padding:14px}#out::placeholder{color:#cedbd4}#calc{margin-top:18px;border-top:1px solid #d3d7cc;padding-top:15px}summary{cursor:pointer;font-weight:600}#inputs{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin:15px 0}#inputs label{font-size:12px}input{font-size:14px;padding:7px;margin-top:4px}#answer.invalid{color:#983218}#answer{color:#214d39;white-space:pre-wrap;font-size:14px;overflow-wrap:anywhere}footer{font-size:13px;color:#536960;margin-top:19px}#intro{max-width:800px}#msg{font-size:13px}#hint{font-size:14px;min-height:42px}#example{color:#984329;background:transparent;border:none;padding-left:0}.aux{font-size:13px}.panel p{font-size:13px}button:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #c37b42} @media(max-width:760px){article{grid-template-columns:1fr}main{padding:20px 15px}.panel,aside{padding:16px}header small{font-size:10px}}
+</style></head>
+<body><main>
+<header><div class="logo"><span class="dot">◒</span> Founder Decisions</div><small>24 Essays. 14 Thinkers. 17 Decision Skills.</small></header>
+<section><div class="label">Offline prompt builder</div><h1 id="title"></h1><p id="intro"></p></section>
+<article>
+<div class="panel">
+<label for="skill">1 &nbsp; Choose a decision</label><select id="skill"></select>
+<label for="facts">2 &nbsp; Describe your situation</label><textarea autocomplete="off" id="facts" rows="5" placeholder="What are you deciding? Add your goal, observations, constraints and time window."></textarea>
+<div class="line"><button id="example">Try a sample case ↗</button><button id="reset">Clear this case</button></div>
+<details id="calc"><summary>Check the numbers</summary><p id="calcNote">Optional. Use one currency and comparable periods. Blank fields stay unknown.</p><div id="inputs"></div><div id="answer" aria-live="polite"></div></details>
+<div id="focusBox"><label for="focus">Short evidence for one task (optional)</label><p>Use just the facts this task needs. When filled, this replaces the case and calculator in the copied prompt.</p><textarea autocomplete="off" rows="3" id="focus" placeholder="Paste one or two checked facts here."></textarea></div>
+</div>
+<aside>
+<div class="line"><h2>3 &nbsp; Take your prompt</h2><button id="copy">Copy prompt</button></div>
+<div id="mode"><button id="compact" aria-pressed="true">One task</button><button id="full" aria-pressed="false">Full guide</button></div>
+<p id="hint"></p>
+<textarea autocomplete="off" id="out" aria-label="Generated prompt" rows="12" readonly placeholder="Enter your situation or try a sample."></textarea>
+<div class="line"><span id="count" class="aux"></span><span id="msg" role="status"></span></div>
+</aside></article>
+<footer><span>Everything runs in this tab. No upload or account required.</span><span>Review sensitive details before pasting into a model.</span></footer>
+</main>
+<script>
+/*MATH*/
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+let compact=true,current,cache=Object.create(null);
+const inputs=()=>Array.from(el('inputs').querySelectorAll('input'));
+for(const [i,v] of data.entries())el('skill').add(new Option(String(i+1).padStart(2,'0')+'   '+v.title,v.skill));
+function refresh(){
+ const text=el('facts').value.trim(), vals=inputs().map(i=>i.value);
+ const used=vals.some(s=>s!=='')||inputs().some(i=>i.validity.badInput);
+ let summary='',valid=true;
+ if(used){try{summary=compute(current.skill,vals)}catch(err){valid=false;summary=err.message}}
+ el('answer').textContent=summary;
+ el('answer').className=valid?'':'invalid';
+ el('focusBox').hidden=!compact;
+ const short=el('focus').value.trim();
+ const evidence=(compact&&short)||[text,summary].filter(Boolean).join('\n\n');
+ el('hint').textContent=compact?'For smaller models. Give one focused assignment and check the result before continuing.':'For deeper analysis. Apply the full skill and challenge the recommendation against your evidence.';
+ const prompt=compact?'Evidence\n'+evidence+'\n\n'+current.compact+(current.focus?'':' Use only these facts. If a necessary input is missing, ask for it.'):current.guide+'\n\n## Founder request and evidence\n\n'+evidence+'\n\nApply the guide. Lead with the decision. Distinguish observations from assumptions. Check the strongest rival explanation and say what evidence would change your call. Draft only.';
+ el('out').value=valid&&evidence?prompt:'';if(compact&&short)el('hint').textContent='Using only the short evidence below the case. Switch to Full guide to include all details and calculations.';
+ el('copy').disabled=!el('out').value;el('count').textContent=el('out').value?prompt.split(/\s+/).length+' words':'';
+ el('msg').textContent=valid?'': 'Complete or clear the calculator.';
+}
+function selectSkill(){
+ if(current)cache[current.skill]=[el('facts').value,inputs().map(i=>i.value),el('calc').open,el('focus').value];
+ current=data.find(x=>x.skill===el('skill').value);
+ const [txt,vals,open,focus]=cache[current.skill]||['',[],false];
+ el('facts').value=txt;el('focus').value=focus||'';el('title').textContent=current.title;el('intro').textContent=current.intro;
+ const spec=calculators[current.skill];el('calc').hidden=!spec;el('calc').open=open;el('inputs').replaceChildren();
+ if(spec)spec[0].forEach((s,i)=>{const l=document.createElement('label');l.textContent=s;const a=document.createElement('input');a.type='number';a.autocomplete='off';a.step='any';a.value=vals[i]??'';a.oninput=()=>{el('focus').value='';refresh()};l.append(a);el('inputs').append(l)});
+ refresh();
+}
+el('skill').onchange=selectSkill;el('focus').oninput=refresh;el('facts').oninput=()=>{el('focus').value='';refresh()};
+function fill(sample){
+ if(sample&&(el('focus').value||el('facts').value||inputs().some(i=>i.value))&&!confirm('Replace this case with a sample?'))return;
+ el('facts').value=sample?current.prompt:'';el('focus').value=sample?(current.focus||''):'';
+ inputs().forEach((input,i)=>input.value=sample?calculators[current.skill][1][i]:'');
+ el('calc').open=sample&&!!inputs().length;refresh();
+}
+el('example').onclick=()=>fill(true);el('reset').onclick=()=>fill(false);
+for(const k of ['compact','full'])el(k).onclick=()=>{compact=k==='compact';for(const b of ['compact','full'])el(b).setAttribute('aria-pressed',String(b===k));refresh()};
+el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(el('out').value);el('msg').textContent='Copied'}catch{el('out').select();el('msg').textContent='Selected. Use your copy shortcut.'}};
+el('skill').value='diagnose-pmf';selectSkill();
+</script></body></html>

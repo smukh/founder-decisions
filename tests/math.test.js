@@ -1,0 +1,18 @@
+const assert=require('node:assert/strict');
+const {compute,calculators}=require('../site/math.js');
+const sample=k=>compute(k,calculators[k][1]);
+assert.match(sample('diagnose-pmf'),/25%.*20\/50 = 40%/);
+assert.match(compute('diagnose-pmf',[100,0,0,0]),/undefined/);
+assert.throws(()=>compute('diagnose-pmf',[10,11,8,8]));
+assert.match(sample('channel-decay'),/5%.*payer 50[\s\S]*2.5%.*payer 30/);
+assert.match(compute('channel-decay',[10,200,0,0,0,0,0,0,0,0]),/no conversions/);
+assert.throws(()=>compute('channel-decay',[10,2,3,0,0,0,0,0,0,0]));
+assert.match(sample('fd-growth-review'),/110 .*10%.*115 .*15%.*difference 5/);
+assert.match(compute('fd-growth-review',[0,2,0,0,2]),/zero base/);
+assert.match(sample('true-fan-math'),/1000 paying.*150.*700 members.*24000/);
+assert.match(compute('true-fan-math',[1,0,0,0,0,0]),/cannot cover/);
+assert.match(sample('default-alive'),/flow M7.*breach M5.*zero balance M4.*shortfall M5.*Low -15000/);
+assert.match(compute('default-alive',[10,2,-3,3,10,2]),/breach M1[^!]*M1 9 \/ M2 6/);
+assert.throws(()=>compute('default-alive',[0,0,0,0,0,121]));
+assert.throws(()=>compute('fd-growth-review',[0,'',0,0,0]));
+console.log('14 calculator checks passed');

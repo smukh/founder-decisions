@@ -1,0 +1,13 @@
+{
+  "name": "founder-decisions",
+  "owner": {
+    "name": "smukh"
+  },
+  "plugins": [
+    {
+      "name": "founder-decisions",
+      "source": "./",
+      "description": "Founder Decisions — 24 Essays. 14 Thinkers. 17 Decision Skills."
+    }
+  ]
+}

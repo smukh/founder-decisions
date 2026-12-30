@@ -1,0 +1,157 @@
+[
+  {
+    "skill": "find-a-wedge",
+    "prompt": "Two cafés asked to try my AI menu designer. Four caterers already pay a temp to retype allergy changes every Friday. I know the caterers. Which problem should I explore?",
+    "checks": [
+      "Prioritize the documented workaround while checking buyer access and safety constraints.",
+      "Ask for a past redacted change and a supervised replay, with no live allergy decisions."
+    ],
+    "compact": "Draft one request for a recent example of the costly workaround. Ask for evidence of what happened, without pitching a solution."
+  },
+  {
+    "skill": "test-the-toy",
+    "prompt": "Our model drafts a report in 30 seconds. Review takes 18 minutes. The buyer needs five minutes end to end. The model vendor promises 10× faster generation. Build?",
+    "checks": [
+      "Even three-second generation leaves more than 18 minutes.",
+      "Test review time and error cost on real cases. Do not treat a vendor promise as delivered."
+    ],
+    "compact": "Name the step still blocking adoption if generation becomes instant. Give one measurement that could change the decision."
+  },
+  {
+    "skill": "fd-first-users",
+    "prompt": "We have a campus textbook exchange, one volunteer and no listings. Should we launch to ten universities next Monday?",
+    "checks": [
+      "Concentrate supply and buyers in one course or comparable cluster.",
+      "Give an invitation, a bounded manual match and a test of unprompted reuse at the next relevant interval."
+    ],
+    "compact": "Draft a two-sentence invitation to one reachable group. Ask for a real upcoming task and offer hands-on help."
+  },
+  {
+    "skill": "diagnose-pmf",
+    "prompt": "Of 200 recent weekly users invited, 50 replied, 20 very disappointed. Among those 50, 12 of 16 accountants and 8 of 34 others said very. Accountants love the reconciliation speed. Six somewhat disappointed non-accountants love speed but need CSV. Only 5 of the 16 responding accountants returned next week. Can we scale paid ads?",
+    "checks": [
+      "Show 20/50 overall, 12/16 versus 8/34, 25% response and 5/16 returns. No automatic scale decision.",
+      "Check cadence and nonresponse. Preserve speed and test CSV with the adjacent group."
+    ],
+    "compact": "Fill in the blank with the actual task from the evidence. Return the completed interview question only.\n\"Can you walk me through the last time you did ___, including which tools you chose and why?\"",
+    "focus": "20 of 50 respondents would be very disappointed to lose the product. 5 of 16 accountants returned next week. The product speeds up reconciliation."
+  },
+  {
+    "skill": "fd-four-fits",
+    "prompt": "We charge $20 per account monthly at 75% gross margin. Assisted sales cost $600 per acquisition. We need payback in six months. There are 2,000 reachable accounts and a $1M annual revenue goal. What breaks?",
+    "checks": [
+      "At flat contribution, six months yields $90 and payback takes 40 months before churn.",
+      "Even 100% penetration yields $480,000 annually. Recheck all four links after repricing or changing market."
+    ],
+    "compact": "Name one mismatch between the sales process and what the customer pays. Suggest a small test of a cheaper way to sell."
+  },
+  {
+    "skill": "channel-decay",
+    "prompt": "Both ad cohorts were measured 30 days after signup. Each got 10,000 impressions and cost $600. Old got 500 clicks, 30 paying accounts and 12 retained. New got 250 clicks, 25 paying and 20 retained. Did our channel die? Should we double spend?",
+    "checks": [
+      "Show click rates 5% and 2.5%, cost per payer $20 and $24, retained cost $50 and $30.",
+      "Hold off on doubling without marginal economics. Compare like audiences and check contribution."
+    ],
+    "compact": "Complete this test plan using the retention day in the evidence. Output only the completed sentence.\n\"Randomly split the same audience between old and new creative, keep spend equal, and compare cost per retained payer on day ___.\"",
+    "focus": "The click rate fell while cost per retained payer fell. We measure retention on day 30."
+  },
+  {
+    "skill": "fd-growth-review",
+    "prompt": "Started with 100 active teams. We added 30, regained 5, lost 25 and the dashboard says 115. Is growth 15%?",
+    "checks": [
+      "The flows imply 110 and 10% growth. The reported total implies 15% and leaves five unexplained.",
+      "Reconcile definitions and duplicate identities before optimizing. Investigate losses."
+    ],
+    "compact": "Name one reason the opening balance plus changes might disagree with the dashboard. Give one check before acting."
+  },
+  {
+    "skill": "market-power",
+    "prompt": "A marketplace owns checkout and 90% of our leads. Our transcription supplier may make the feature free. Should we open-source our importer?",
+    "checks": [
+      "Map which party retains demand and how a cheaper complement differs from a substitute.",
+      "Test whether importer adoption drives profitable direct repeat use despite bundling. Do not assume data rights."
+    ],
+    "compact": "Name who controls the next purchase. Describe one test of what customers would still pay us for if a supplier offered the feature free."
+  },
+  {
+    "skill": "status-loop",
+    "prompt": "Our forum rewards post count. AI posts tripled, reader saves fell and new experts leave. Should we add more badges?",
+    "checks": [
+      "Identify an easily gamed signal and distinguish visibility from reader value.",
+      "Test credible recognition and newcomer access. Track quality and abuse with rollback."
+    ],
+    "compact": "Propose one way a newcomer can earn recognition for a verified useful contribution. Explain how a spammer might exploit it."
+  },
+  {
+    "skill": "true-fan-math",
+    "prompt": "I need $72,000 annual income plus $8,000 overhead. Members pay $100 annually and cost $20 each. Annual churn is 15%. I have 700 service hours and each member needs one hour. Is this viable?",
+    "checks": [
+      "1,000 active members at $80 each and 150 replacements per year at steady state.",
+      "Capacity is 700 members, leaving a $24,000 gap. Test pricing or service changes."
+    ],
+    "compact": "Given the checked capacity and income gap, suggest one change to the offer and one way to test whether buyers accept it."
+  },
+  {
+    "skill": "revenue-quality",
+    "prompt": "Both contracts pay $120k this year. A costs $20k to deliver but can cancel monthly. B costs $80k to deliver and is prepaid for a year. Which is better?",
+    "checks": [
+      "At full realization gross profits are $100k and $40k. Prepayment changes cash timing.",
+      "Separate renewal and cancellation risk from margin. State a condition that flips the choice."
+    ],
+    "compact": "Name the contract term most likely to reverse the ranking and draft one question to verify it."
+  },
+  {
+    "skill": "default-alive",
+    "prompt": "We have $90k cash. Starting this month collections are $30k, then rise $5k each month. Costs stay $60k per month. Investors expressed interest. What happens without a round?",
+    "checks": [
+      "Month-end balances in thousands are 60, 35, 15, 0, −10, −15, −15. First shortfall M5 before M7 break-even.",
+      "Call default dead on this path. Flag M4 zero, earlier timing risk and a fallback with lead time. Exclude investor interest."
+    ],
+    "compact": "Use the supplied first risk period. Name one reversible cash-preserving action and the lead time to verify before setting a deadline."
+  },
+  {
+    "skill": "founder-leverage",
+    "prompt": "A client wants an exclusive one-off workflow. It covers payroll, but we want reusable software and have no other near-term cash. How do I decide?",
+    "checks": [
+      "Protect the cash floor while separating client-specific work from reusable know-how.",
+      "Check exclusivity terms, propose a bounded scope and identify a walk-away condition."
+    ],
+    "compact": "Name one deliverable we could reuse only with permission. Draft one question that clarifies ownership."
+  },
+  {
+    "skill": "fd-product-brief",
+    "prompt": "Sales wants an AI dashboard after one lost deal. Ten existing users report failed imports. We can ship one small change. Write the decision.",
+    "checks": [
+      "Choose based on observed pain while checking severity and obligations.",
+      "Write a non-goal, acceptance example, owner and honest customer-facing answer."
+    ],
+    "compact": "Write one testable acceptance example for the chosen outcome. Include the failure case and what the customer should see."
+  },
+  {
+    "skill": "fd-founder-mode",
+    "prompt": "Our VP reports healthy onboarding. I saw two customers abandon setup. Should I approve every release personally?",
+    "checks": [
+      "Inspect a representative sample with the owner before changing decision rights.",
+      "Preserve delegated decisions. Give escalation and hand-back conditions."
+    ],
+    "compact": "Draft a transparent request to review a sample with the team. Say which decision remains with the owner."
+  },
+  {
+    "skill": "crisis-brief",
+    "prompt": "Our largest buyer paused renewal. Payroll is in nine days and the CEO thinks everyone will quit. Draft our next move.",
+    "checks": [
+      "Separate paused renewal from confirmed loss and fears from facts. Find actual cash timing immediately.",
+      "Propose containment and a fallback before payroll. Draft a factual, appropriately limited team update."
+    ],
+    "compact": "Write a short team update with the verified event, next action and next check-in. Leave uncertain outcomes open."
+  },
+  {
+    "skill": "maker-schedule",
+    "prompt": "I work 09:00–17:00 IST. Lunch is fixed 12:00–13:00. Two movable calls run 10:00–10:30 and 14:00–14:30. I need two 3-hour coding blocks. Can this work?",
+    "checks": [
+      "Originally zero three-hour slots. Move calls together to 16:00–17:00 for blocks 09:00–12:00 and 13:00–16:00, or equivalent.",
+      "Keep lunch, time zone and availability constraints. Draft only."
+    ],
+    "compact": "Draft a polite request to move the meeting into the supplied contact window. Preserve the time zone and ask whether the time works."
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "name": "founder-decisions",
+  "version": "1.1.0",
+  "description": "Founder Decisions — 24 Essays. 14 Thinkers. 17 Decision Skills.",
+  "author": {
+    "name": "smukh"
+  },
+  "keywords": [
+    "founders",
+    "startups",
+    "growth",
+    "product",
+    "skills"
+  ],
+  "skills": [
+    "./skills/find-a-wedge",
+    "./skills/test-the-toy",
+    "./skills/fd-first-users",
+    "./skills/diagnose-pmf",
+    "./skills/fd-four-fits",
+    "./skills/channel-decay",
+    "./skills/fd-growth-review",
+    "./skills/market-power",
+    "./skills/status-loop",
+    "./skills/true-fan-math",
+    "./skills/revenue-quality",
+    "./skills/default-alive",
+    "./skills/founder-leverage",
+    "./skills/fd-product-brief",
+    "./skills/fd-founder-mode",
+    "./skills/crisis-brief",
+    "./skills/maker-schedule"
+  ]
+}
