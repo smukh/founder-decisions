@@ -1,5 +1,17 @@
 # Founder Decisions
 
+<p>
+  <a href="https://github.com/smukh/founder-decisions/tree/main/skills"><img alt="Skills: 17" src="https://img.shields.io/badge/skills-17-1f6feb"></a>
+  <a href="https://agentskills.io/specification"><img alt="Format: Agent Skills" src="https://img.shields.io/badge/format-Agent%20Skills-6f42c1"></a>
+  <a href="https://github.com/smukh/founder-decisions/tags"><img alt="Latest version" src="https://img.shields.io/github/v/tag/smukh/founder-decisions?label=version"></a>
+  <a href="https://github.com/smukh/founder-decisions/archive/refs/heads/main.zip"><img alt="Download the offline prompt builder and skills" src="https://img.shields.io/badge/offline-prompt%20builder-16764b"></a>
+  <a href="https://github.com/smukh/founder-decisions"><img alt="GitHub stars" src="https://img.shields.io/github/stars/smukh/founder-decisions?style=flat&amp;logo=github"></a>
+</p>
+
+<p>
+  <a href="https://webafterai.substack.com/"><img alt="Subscribe to Web After AI" src="https://img.shields.io/badge/Subscribe-Web%20After%20AI-f65a23?logo=substack&amp;logoColor=white"></a>
+</p>
+
 **24 Essays. 14 Thinkers. 17 Decision Skills.**
 
 Should you spend more on acquisition, change your pricing, or fix retention first? Founder Decisions gives your AI assistant a way to work through that question with the numbers and customer evidence you have.
