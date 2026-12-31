@@ -3,9 +3,9 @@
 <p>
   <a href="https://github.com/smukh/founder-decisions/tree/main/skills"><img alt="Skills: 19" src="https://img.shields.io/badge/skills-19-1f6feb"></a>
   <a href="https://agentskills.io/specification"><img alt="Format: Agent Skills" src="https://img.shields.io/badge/format-Agent%20Skills-6f42c1"></a>
-  <a href="https://github.com/smukh/founder-decisions/tags"><img alt="Latest version" src="https://img.shields.io/github/v/tag/smukh/founder-decisions?label=version"></a>
+  <a href="https://github.com/smukh/founder-decisions/releases/latest"><img alt="Latest GitHub release" src="https://img.shields.io/github/v/release/smukh/founder-decisions?label=release"></a>
   <a href="https://github.com/smukh/founder-decisions/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/smukh/founder-decisions?label=license"></a>
-  <a href="https://github.com/smukh/founder-decisions/archive/refs/heads/main.zip"><img alt="Download the offline prompt builder and skills" src="https://img.shields.io/badge/offline-prompt%20builder-16764b"></a>
+  <a href="https://github.com/smukh/founder-decisions/releases/download/v2.0.0/founder-decisions-offline.html"><img alt="Download the standalone offline prompt builder" src="https://img.shields.io/badge/offline-prompt%20builder-16764b"></a>
   <a href="https://github.com/smukh/founder-decisions"><img alt="GitHub stars" src="https://img.shields.io/github/stars/smukh/founder-decisions?style=flat&amp;logo=github"></a>
 </p>
 
@@ -17,9 +17,11 @@
 
 Should you spend more on acquisition, change your pricing, or fix retention first? Founder Decisions gives your AI assistant a way to work through that question with the numbers and customer evidence you have.
 
-Start with **founder-diagnose** to choose among 17 decision guides. Use **founder-council** to compare two plausible strategies and identify what would change the call. Use the skills individually in an agent or copy a prompt into a local or hosted model.
+[**Release v2.0.0**](https://github.com/smukh/founder-decisions/releases/tag/v2.0.0) · [Download the complete ZIP](https://github.com/smukh/founder-decisions/releases/download/v2.0.0/founder-decisions-v2.0.0.zip) · [Download the offline builder](https://github.com/smukh/founder-decisions/releases/download/v2.0.0/founder-decisions-offline.html)
 
-[Browse the skills](#choose-a-skill) · [Try 19 examples](EXAMPLES.md) · [Explore the essays](docs/READINGS.md) · [Download the pack](https://github.com/smukh/founder-decisions/archive/refs/heads/main.zip)
+Choose from 17 decision guides, or use [founder-diagnose](skills/founder-diagnose/SKILL.md) to find a starting point. When two strategies look plausible, [founder-council](skills/founder-council/SKILL.md) compares the arguments and suggests a test.
+
+[Browse all 19 skills](#choose-a-skill) · [Try the practice cases](EXAMPLES.md) · [Explore the essays](docs/READINGS.md)
 
 ## Quick start
 
@@ -36,7 +38,7 @@ npx skills add smukh/founder-decisions --list
 npx skills add smukh/founder-decisions --skill channel-decay
 ```
 
-**Without installation**, open any skill in the table below and paste its instructions into a chat with your question. You can also [download the ZIP](https://github.com/smukh/founder-decisions/archive/refs/heads/main.zip), extract it, and open [site/index.html](site/index.html) in your browser to build a prompt offline.
+**Without installation**, [download the standalone HTML file](https://github.com/smukh/founder-decisions/releases/download/v2.0.0/founder-decisions-offline.html) and open it in your browser. Choose a skill, enter your situation or try a sample, then copy the prompt into a local or hosted model. The [complete ZIP](https://github.com/smukh/founder-decisions/releases/download/v2.0.0/founder-decisions-v2.0.0.zip) includes the same builder in `site/index.html`.
 
 ## Where to start
 
@@ -101,7 +103,7 @@ The offline builder lets you choose how much work to give the model.
 
 Five built-in calculators cover survey responses, acquisition costs, growth, paying supporters and cash flow. The builder runs locally and makes no network requests. Review what you copy into an external service, especially customer information and financial figures.
 
-In a [17-case benchmark](evals/RESULTS.md), the full guides helped the frontier model cover more decision criteria. The 0.6B local model still missed basic arithmetic. Check the numbers independently and choose a prompt size your model can handle.
+In a [single 17-case comparison](evals/RESULTS.md), the frontier model scored higher with the full guides. The 0.6B local model struggled with arithmetic in both conditions. Check the numbers independently and choose a prompt size your model can handle.
 
 For a shorter standing instruction, use the [one-page guide](guidance/founder-decisions.md). To compare outputs across models, use the [practice cases](EXAMPLES.md) and [evaluation rubric](evals/README.md).
 
