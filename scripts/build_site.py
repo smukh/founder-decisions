@@ -1,5 +1,5 @@
 """Build the portable offline prompt builder from the published skills."""
-import base64, hashlib, json, re, sys
+import base64, hashlib, html as markup, json, re, sys
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 def read(p):return (root/p).read_text(encoding='utf-8')
@@ -15,6 +15,7 @@ def render():
  # Keep case text inert even when it contains HTML or a closing script tag.
  payload=json.dumps(data,ensure_ascii=False).replace('<',r'\u003c')
  page=read('site/template.html').replace('/*MATH*/',read('site/math.js')).replace('/*DATA*/',payload)
+ page=page.replace('__CONTEXT__',markup.escape(read('company-context.template.md')))
  for tag in ('script','style'):
   block=page.split('<'+tag+'>',1)[1].split('</'+tag+'>',1)[0]
   digest=base64.b64encode(hashlib.sha256(block.encode('utf-8')).digest()).decode('ascii')

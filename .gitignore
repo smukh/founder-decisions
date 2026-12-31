@@ -9,3 +9,8 @@ node_modules/
 *.zip
 *.pem
 *.key
+
+# Private company data and local evaluation runs
+.founder-context*.md
+company-context.private*.md
+/evals/runs/

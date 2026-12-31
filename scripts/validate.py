@@ -36,11 +36,15 @@ for p in folders:
   check(url in part and '../skills/'+p.name+'/SKILL.md' in part,p.name+' reverse link '+k)
   seen.add(k)
  for f in ['README.md','EXAMPLES.md']:check('skills/'+p.name+'/SKILL.md' in read(f),p.name+' absent from '+f)
+route=read('skills/founder-diagnose/SKILL.md')
+core=names-{'founder-diagnose','founder-council'}
+check(set(re.findall(r'`([a-z0-9-]+)`',route))==core,'Routing map mismatch')
+check(len(core)==17 and f'badge/skills-{len(names)}-' in read('README.md'),'Check public count')
 check(seen==set(sources),'Unmapped sources')
 for p in root.rglob('*.md'):
  for link in re.findall(r'\]\(([^)]+)\)',p.read_text(encoding='utf-8')):
   if not link.startswith(('https://','#')):check((p.parent/link.split('#')[0]).exists(),str(p)+' broken link '+link)
-check(len(names)==17 and len(set(re.findall(r'author = [{]([^}]+)[}]',read('references.bib'))))==14,'Check skill and author counts')
+check(len(names)==19 and len(set(re.findall(r'author = [{]([^}]+)[}]',read('references.bib'))))==14,'Check skill and author counts')
 check(read('site/index.html')==render(),'Run python3 scripts/build_site.py')
-check(all(c['checks'][0] not in read('site/index.html') for c in cases),'Rubric exposed in page')
+check(all(item not in read('site/index.html') for c in cases for item in c['checks']),'Rubric exposed in page')
 print(f'Passed · {len(names)} skills · {len(cases)} cases · {len(seen)} readings · both manifests · local links · offline page')

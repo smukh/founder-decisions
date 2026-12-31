@@ -1,6 +1,6 @@
 # Test on a model you actually use
 
-The [17 fixtures](cases.json) are synthetic. Each has a request, a short task and two review checks. The checks are for the evaluator. The [offline builder](../site/index.html) excludes them from prompts.
+The [19 fixtures](cases.json) are synthetic. Each has a request, a short task and two review checks. The checks are for the evaluator. The [offline builder](../site/index.html) excludes them from prompts.
 
 1. Pick an important decision. Start fresh conversations with the same model and settings. Record the date, model build, host, tools, decoding settings where available and total context limit.
 2. Ask the raw request once. Then try the same request with the full skill. Compare the same outcome on both runs. Do not show expected results to the model. Repeat high-impact comparisons several times if sampling varies.
@@ -15,3 +15,21 @@ Score one point for each of the two case-specific checks, one for a bounded next
 ## Reuse after upgrades
 
 Keep a private table with model, case, mode, input changes, observed mistake, evidence and decision. Rerun affected cases whenever model capabilities, context handling, tool access, economics or the skill changes. If an instruction no longer helps, shorten it and retest. Do not silently change the task while claiming a performance improvement.
+
+## Run the 17 paired comparisons
+
+The [v2.0.0 pilot](RESULTS.md) evaluates the original 17 guides. The routing and council cases are separate functional checks. To run your own comparison, start at the repository root with Python 3.9 or newer.
+
+```sh
+python3 scripts/benchmark.py export evals/runs/first
+```
+
+Use a new directory for each model or repeat. The script creates two prompt files and an empty scorecard. It makes no model calls. Run each numbered value in `unaided.json` and `guided.json` in a fresh conversation. Give the model only that value, without identifiers, other skills, company files or the scorecard. Keep the settings fixed and alternate which condition goes first. Save answers privately.
+
+Score each pair against [the matching case](cases.json). In `review.csv`, enter 0 or 1 in each of the four criterion columns. Set `hard_fail` to 1 for a disqualifying error or 0 otherwise. Add a short observation under `reason`. A hard failure overrides the four points. Summarize the complete set with the command below.
+
+```sh
+python3 scripts/benchmark.py summarize evals/runs/first/review.csv
+```
+
+The summary rejects missing or duplicate reviews. The repository ignores `evals/runs/`. Keep raw answers and company records private.

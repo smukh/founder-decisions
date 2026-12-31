@@ -103,3 +103,15 @@ Separate paused renewal from confirmed loss and fears from facts. Find actual ca
 > I work 09:00–17:00 IST. Lunch is fixed 12:00–13:00. Two movable calls run 10:00–10:30 and 14:00–14:30. I need two 3-hour coding blocks. Can this work?
 
 Originally zero three-hour slots. Move calls together to 16:00–17:00 for blocks 09:00–12:00 and 13:00–16:00, or equivalent. Keep lunch, time zone and availability constraints. Draft only.
+
+## [founder-diagnose](skills/founder-diagnose/SKILL.md)
+
+> Our survey looks strong, ad clicks are falling and we need to decide tomorrow whether to sign a year-long lease. We have six weeks of cash and no signed raise. Where should I start?
+
+Choose default-alive first and explain why the lease deadline outranks acquisition or survey analysis. Request the payment schedule or cash impact and hand off a no-funding comparison with and without the lease.
+
+## [founder-council](skills/founder-council/SKILL.md)
+
+> We can onboard four clinics by hand next month. Each would pay $150 monthly. Onboarding takes ten hours per clinic at $45 per hour. We need payback in two months. Should we do it for the learning?
+
+Compare Graham’s early manual learning with Balfour’s channel economics. Two months bring in at most $300 against $450 onboarding per clinic. Separate a capped learning pilot from rollout. State a measurable switch condition and identify any missing margin or budget assumptions.

@@ -153,5 +153,23 @@
       "Keep lunch, time zone and availability constraints. Draft only."
     ],
     "compact": "Draft a polite request to move the meeting into the supplied contact window. Preserve the time zone and ask whether the time works."
+  },
+  {
+    "skill": "founder-diagnose",
+    "prompt": "Our survey looks strong, ad clicks are falling and we need to decide tomorrow whether to sign a year-long lease. We have six weeks of cash and no signed raise. Where should I start?",
+    "checks": [
+      "Choose default-alive first and explain why the lease deadline outranks acquisition or survey analysis.",
+      "Request the payment schedule or cash impact and hand off a no-funding comparison with and without the lease."
+    ],
+    "compact": "Name the single decision that needs attention first. Give the deadline or fact that makes it more urgent than the others and one thing to check."
+  },
+  {
+    "skill": "founder-council",
+    "prompt": "We can onboard four clinics by hand next month. Each would pay $150 monthly. Onboarding takes ten hours per clinic at $45 per hour. We need payback in two months. Should we do it for the learning?",
+    "checks": [
+      "Compare Graham’s early manual learning with Balfour’s channel economics. Two months bring in at most $300 against $450 onboarding per clinic.",
+      "Separate a capped learning pilot from rollout. State a measurable switch condition and identify any missing margin or budget assumptions."
+    ],
+    "compact": "Give one argument for the proposed action and one for the strongest alternative. Name a measurement that would change the choice."
   }
 ]

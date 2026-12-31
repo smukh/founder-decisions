@@ -1,7 +1,7 @@
 {
   "name": "founder-decisions",
-  "version": "1.1.0",
-  "description": "Founder Decisions — 24 Essays. 14 Thinkers. 17 Decision Skills.",
+  "version": "2.0.0",
+  "description": "Founder Decisions — 24 Essays. 14 Thinkers. 19 Decision Skills.",
   "author": {
     "name": "smukh"
   },
@@ -13,6 +13,8 @@
     "skills"
   ],
   "skills": [
+    "./skills/founder-diagnose",
+    "./skills/founder-council",
     "./skills/find-a-wedge",
     "./skills/test-the-toy",
     "./skills/fd-first-users",

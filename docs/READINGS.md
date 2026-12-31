@@ -8,7 +8,7 @@ Market pull makes an adequate product easier to sell. Long sales cycles, weak us
 
 **Field check**  Inspect unsolicited renewals and failed deals in the same segment. An emerging product can create a category, so lack of a budget line alone is inconclusive.
 
-[find-a-wedge](../skills/find-a-wedge/SKILL.md) · [diagnose-pmf](../skills/diagnose-pmf/SKILL.md) · [fd-four-fits](../skills/fd-four-fits/SKILL.md)
+[find-a-wedge](../skills/find-a-wedge/SKILL.md) · [diagnose-pmf](../skills/diagnose-pmf/SKILL.md) · [fd-four-fits](../skills/fd-four-fits/SKILL.md) · [founder-diagnose](../skills/founder-diagnose/SKILL.md)
 
 ## 02 · [Do Things That Don't Scale](https://paulgraham.com/ds.html) — Paul Graham
 
@@ -16,7 +16,7 @@ Founder-led recruitment and exceptional attention can reveal the product before 
 
 **Field check**  Compare what users repeat alone with what only happens while the founder is present. Automate a repeated constraint and track custom work separately.
 
-[fd-first-users](../skills/fd-first-users/SKILL.md)
+[fd-first-users](../skills/fd-first-users/SKILL.md) · [founder-council](../skills/founder-council/SKILL.md)
 
 ## 03 · [The Law of Shitty Clickthroughs](https://andrewchen.com/the-law-of-shitty-clickthroughs/) — Andrew Chen
 
@@ -58,7 +58,7 @@ When a scarce distribution or trust function becomes digital, the business with 
 
 **Field check**  Trace every link in that cycle. Physical capacity, supplier exclusivity or a user who checks several platforms can limit concentration.
 
-[market-power](../skills/market-power/SKILL.md) · [status-loop](../skills/status-loop/SKILL.md)
+[market-power](../skills/market-power/SKILL.md) · [status-loop](../skills/status-loop/SKILL.md) · [founder-council](../skills/founder-council/SKILL.md)
 
 ## 08 · [How to Get Startup Ideas](https://www.paulgraham.com/startupideas.html) — Paul Graham
 
@@ -110,7 +110,7 @@ Growth depends on four interacting relationships. A product can satisfy users ye
 
 [fd-four-fits](../skills/fd-four-fits/SKILL.md) · [revenue-quality](../skills/revenue-quality/SKILL.md)
 
-The linked series covers [overview](https://brianbalfour.com/essays/product-market-fit-isnt-enough) · [market–product](https://brianbalfour.com/essays/market-product-fit) · [product–channel](https://brianbalfour.com/essays/product-channel-fit-for-growth) · [channel–model](https://brianbalfour.com/essays/channel-model-fit-for-user-acquisition) · [model–market](https://brianbalfour.com/essays/model-market-fit-threshold-for-growth) · [changing segments](https://brianbalfour.com/essays/key-lessons-for-100m-growth) · [HubSpot case](https://brianbalfour.com/essays/hubspot-growth-framework-100m).
+The linked series covers [overview](https://brianbalfour.com/essays/product-market-fit-isnt-enough) · [market–product](https://brianbalfour.com/essays/market-product-fit) · [product–channel](https://brianbalfour.com/essays/product-channel-fit-for-growth) · [channel–model](https://brianbalfour.com/essays/channel-model-fit-for-user-acquisition) · [model–market](https://brianbalfour.com/essays/model-market-fit-threshold-for-growth) · [changing segments](https://brianbalfour.com/essays/key-lessons-for-100m-growth) · [HubSpot case](https://brianbalfour.com/essays/hubspot-growth-framework-100m). · [founder-diagnose](../skills/founder-diagnose/SKILL.md) · [founder-council](../skills/founder-council/SKILL.md)
 
 ## 14 · [Default Alive or Default Dead?](https://paulgraham.com/aord.html) — Paul Graham
 
@@ -118,7 +118,7 @@ Compare the path to profitability with remaining resources before an emergency. 
 
 **Field check**  Model cash timing as a separate operational check. Work backward from shortfall by the time needed for a fallback to take effect.
 
-[default-alive](../skills/default-alive/SKILL.md) · [crisis-brief](../skills/crisis-brief/SKILL.md)
+[default-alive](../skills/default-alive/SKILL.md) · [crisis-brief](../skills/crisis-brief/SKILL.md) · [founder-diagnose](../skills/founder-diagnose/SKILL.md) · [founder-council](../skills/founder-council/SKILL.md)
 
 ## 15 · [Good Product Manager/Bad Product Manager](https://a16z.com/good-product-manager-bad-product-manager/) — Ben Horowitz
 
@@ -134,7 +134,7 @@ A cheaper complement can raise demand for what you sell. Standardization or open
 
 **Field check**  Ask which demand rises when an adjacent cost falls. Include switching and maintenance. Free access can still be costly to adopt.
 
-[test-the-toy](../skills/test-the-toy/SKILL.md) · [market-power](../skills/market-power/SKILL.md) · [revenue-quality](../skills/revenue-quality/SKILL.md)
+[test-the-toy](../skills/test-the-toy/SKILL.md) · [market-power](../skills/market-power/SKILL.md) · [revenue-quality](../skills/revenue-quality/SKILL.md) · [founder-council](../skills/founder-council/SKILL.md)
 
 ## 17 · [Startup Playbook](https://playbook.samaltman.com/) — Sam Altman
 
@@ -150,7 +150,7 @@ Revenue differs in predictability, defensibility, margin and dependence on custo
 
 **Field check**  Reconcile gross profit and incremental contribution separately. Stress a lost customer or repriced supplier before comparing two equal sales figures.
 
-[fd-four-fits](../skills/fd-four-fits/SKILL.md) · [market-power](../skills/market-power/SKILL.md) · [true-fan-math](../skills/true-fan-math/SKILL.md) · [revenue-quality](../skills/revenue-quality/SKILL.md) · [default-alive](../skills/default-alive/SKILL.md)
+[fd-four-fits](../skills/fd-four-fits/SKILL.md) · [market-power](../skills/market-power/SKILL.md) · [true-fan-math](../skills/true-fan-math/SKILL.md) · [revenue-quality](../skills/revenue-quality/SKILL.md) · [default-alive](../skills/default-alive/SKILL.md) · [founder-council](../skills/founder-council/SKILL.md)
 
 ## 19 · [Founder Mode](https://paulgraham.com/foundermode.html) — Paul Graham
 
@@ -190,7 +190,7 @@ A loss-of-access survey helps identify a group that values a benefit. Enthusiast
 
 **Field check**  Show raw counts before and after segmentation. Validate on the next comparable cohort and cross-check behavior. A change in sample mix is not product progress.
 
-[diagnose-pmf](../skills/diagnose-pmf/SKILL.md) · [fd-product-brief](../skills/fd-product-brief/SKILL.md)
+[diagnose-pmf](../skills/diagnose-pmf/SKILL.md) · [fd-product-brief](../skills/fd-product-brief/SKILL.md) · [founder-council](../skills/founder-council/SKILL.md)
 
 ## 24 · [Maker's Schedule, Manager's Schedule](https://paulgraham.com/makersschedule.html) — Paul Graham
 
